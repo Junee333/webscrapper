@@ -21,7 +21,7 @@
         <maven.compiler.target>1.8</maven.compiler.target>
         <maven.test.skip>true</maven.test.skip>
         <org.mapstruct.version>1.2.0.Final</org.mapstruct.version>
-        <org.projectlombok.version>1.16.14</org.projectlombok.version>
+        <org.projectlombok.version>1.18.36</org.projectlombok.version>
         <mysql.version>6.0.6</mysql.version>
         <com.h2database.version>1.4.196</com.h2database.version>
         <org.springframework.boot.version>1.5.9.RELEASE</org.springframework.boot.version>
